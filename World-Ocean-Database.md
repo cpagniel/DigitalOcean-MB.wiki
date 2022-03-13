@@ -12,6 +12,10 @@ The following query was made in the [World Ocean Database](https://www.ncei.noaa
    <img src="https://github.com/cpagniel/DigitalOcean-MB/blob/main/docs/WOD/WOD_data_distribution_plot.png" alt="[WOD Data Distribution]" width="400px">
 </p>
 
+## Files
+
+The files can be downloaded from [this Shared Google Drive](https://drive.google.com/drive/folders/1cx6bPEEMJ_JIX-7TSvqUNq3Ryddii5_y?usp=sharing).
+
 The files will be of the form:
 
 * ocldb1647212054.8839.OSD.tar.gz
