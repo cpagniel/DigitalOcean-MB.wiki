@@ -1,1 +1,1 @@
-![WOD Data Distribution Plot](docs/WOD/WOD_data_distribution_plot.jpg)
+![WOD Data Distribution Plot](DigitalOcean-MB/docs/WOD/WOD_data_distribution_plot.jpg)
