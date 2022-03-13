@@ -1,1 +1,1 @@
-![WOD Data Distribution Plot](https://github.com/cpagniel/DigitalOcean-MB/blob/main/docs/WOD/WOD_data_distribution_plot.jpg)
+<img scr="\main\docs\WOD\WOD_data_distribution_plot.jpg"</img>
