@@ -1,1 +1,2 @@
-Welcome to the DigitalOcean-MB wiki!
+Welcome to the DigitalOcean-MB Wiki!
+
