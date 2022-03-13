@@ -1,1 +1,1 @@
-UNDER CONSTRUCTION
+![WOD Data Distribution Plot](docs/WOD/WOD_data_distribution_plot.jpg)
