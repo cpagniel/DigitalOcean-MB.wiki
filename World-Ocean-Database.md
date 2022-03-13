@@ -2,7 +2,7 @@
 
 The following query was made in the [World Ocean Database](https://www.ncei.noaa.gov/access/world-ocean-database-select/dbsearch.html):
 <p align="center">
-<img src="https://github.com/cpagniel/DigitalOcean-MB/blob/main/docs/WOD/WOD_search_criteria.png" width="600px">
+<img src="https://github.com/cpagniel/DigitalOcean-MB/blob/main/docs/WOD/WOD_search_criteria.png" width="700px">
 </p>
 
 ## Query Results
