@@ -1,1 +1,1 @@
-![Book logo](/docs/WOD/WOD_data_distribution_plot.png)
+![](https://github.com/cpagniel/DigitalOcean-MB/blob/main/docs/WOD/WOD_data_distribution_plot.png)
