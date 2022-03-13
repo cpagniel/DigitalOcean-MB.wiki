@@ -1,1 +1,1 @@
-![](/docs/WOD/WOD_data_distribution_plot.jpg)
+![Book logo](/docs/WOD/WOD_data_distribution_plot.jpg)
