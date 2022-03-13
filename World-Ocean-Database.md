@@ -1,1 +1,1 @@
-<img scr="\main\docs\WOD\WOD_data_distribution_plot.jpg"</img>
+<img scr="\main\docs\WOD\WOD_data_distribution_plot.jpg">
