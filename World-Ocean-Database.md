@@ -20,7 +20,7 @@ The following query was made in the [World Ocean Database](https://www.ncei.noaa
 
 ## Files
 
-![GitHub last commit](https://img.shields.io/github/last-commit/cpagniel/DigitalOcean-MB/wiki/World-Ocean-Database/)
+![Last Download of WOD](https://img.shields.io/badge/last%20download-03%2F14%2F2022-brightgreen)
 
 The files can be downloaded from [this Shared Google Drive](https://drive.google.com/drive/folders/1cx6bPEEMJ_JIX-7TSvqUNq3Ryddii5_y?usp=sharing). Each cast will will be separated into a single [netCDF](https://www.ncei.noaa.gov/access/world-ocean-database-select/netCDF_info.html).
 
