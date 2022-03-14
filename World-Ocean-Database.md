@@ -14,13 +14,12 @@ The following query was made in the [World Ocean Database](https://www.ncei.noaa
 ## Query Results
 
 <p align="center">
+   <img src ="https://img.shields.io/badge/last%20download-03%2F14%2F2022-brightgreen">
+</p>
 
-<img src ="https://img.shields.io/badge/last%20download-03%2F14%2F2022-brightgreen">
-
-
-<img src="https://github.com/cpagniel/DigitalOcean-MB/blob/main/docs/WOD/WOD_cast_count.png" width="300px">
+<p align="center">
+   <img src="https://github.com/cpagniel/DigitalOcean-MB/blob/main/docs/WOD/WOD_cast_count.png" width="300px">
    <img src="https://github.com/cpagniel/DigitalOcean-MB/blob/main/docs/WOD/WOD_data_distribution_plot.png" alt="[WOD Data Distribution]" width="400px">
-
 </p>
 
 ## Files
